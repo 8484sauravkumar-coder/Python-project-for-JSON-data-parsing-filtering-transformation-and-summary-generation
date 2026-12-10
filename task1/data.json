@@ -1,0 +1,30 @@
+
+{
+    "students": [
+        {
+            "name": "Rahul",
+            "marks": 85,
+            "status": "active"
+        },
+        {
+            "name": "Amit",
+            "marks": 65,
+            "status": "active"
+        },
+        {
+            "name": "Priya",
+            "marks": 92,
+            "status": "active"
+        },
+        {
+            "name": "Rohan",
+            "marks": 55,
+            "status": "inactive"
+        },
+        {
+            "name": "Neha",
+            "marks": 75,
+            "status": "active"
+        }
+    ]
+}

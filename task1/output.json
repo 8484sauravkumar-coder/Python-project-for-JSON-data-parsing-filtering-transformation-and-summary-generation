@@ -1,0 +1,24 @@
+{
+    "students": [
+        {
+            "name": "RAHUL",
+            "marks": 85,
+            "grade": "A"
+        },
+        {
+            "name": "PRIYA",
+            "marks": 92,
+            "grade": "A"
+        },
+        {
+            "name": "NEHA",
+            "marks": 75,
+            "grade": "B"
+        }
+    ],
+    "summary": {
+        "total_students": 5,
+        "filtered_students": 3,
+        "average_marks": 84.0
+    }
+}
